@@ -1,0 +1,49 @@
+# ---- E3R: RoBERTa-base single-source cross-domain (IJACSA revision, 17 Dec 2026)
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 1 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 2 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Movies_and_TV --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Books --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Electronics --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ft_linear --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method bn --d 64 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 0.5 --epochs 4 --seed 3 --out results/E3R.jsonl
+--tag E3R --train amz_Home_and_Kitchen --tests amz_Books,amz_Electronics,amz_Home_and_Kitchen,amz_Movies_and_TV --model roberta-base --method ae --d 64 --lam 2.0 --epochs 4 --seed 3 --out results/E3R.jsonl
